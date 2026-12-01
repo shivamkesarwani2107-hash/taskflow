@@ -451,11 +451,7 @@ function App() {
 
                     <div className="flex shrink-0 items-center gap-1">
                       <button
-                        onClick={() => {
-                          setInput(task.title);
-                          setCategory(task.category);
-                          setEditingId(task.id);
-                        }}
+                        onClick={() => editTask(task)}
                         className="grid h-8 w-8 place-items-center rounded-lg text-slate-400 transition hover:bg-indigo-50 hover:text-indigo-600"
                         title="Edit"
                       >
