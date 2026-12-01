@@ -204,7 +204,7 @@ function App() {
               </h2>
 
               <p className="mt-2 text-sm text-slate-500">
-                Let's make today productive. One task at a time.
+                Let's make today productive. Complete One task at a time.
               </p>
             </div>
 
@@ -290,7 +290,6 @@ function App() {
             </div>
           </section>
 
-          {/* ADD TASK */}
           <section className="rounded-2xl border border-slate-100 bg-white p-6 shadow-sm">
             <div className="flex items-center justify-between">
               <div>
@@ -348,7 +347,7 @@ function App() {
             </div>
           </section>
 
-          {/* TASK LIST */}
+        
           <section className="rounded-2xl border border-slate-100 bg-white p-6 shadow-sm">
 
             <div className="flex flex-wrap items-center justify-between gap-4">
@@ -485,7 +484,7 @@ function App() {
           <footer className="pb-5 text-center text-xs text-slate-400">
             Made for better focus.{" "}
             <span className="font-medium text-indigo-500">
-              Built with React & Tailwind CSS.
+              Built with React & Tailwind CSS
             </span>
           </footer>
         </div>
